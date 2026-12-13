@@ -29,5 +29,12 @@
       <description>&lt;p&gt;Tai mano pirmasis įrašas, sukurtas su Hugo statinio puslapio generatoriumi.&lt;/p&gt;
 &lt;p&gt;Svetainė talpinama GitHub Pages.&lt;/p&gt;</description>
     </item>
+    <item>
+      <title>Apie mane</title>
+      <link>https://dom-som.github.io/apie/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://dom-som.github.io/apie/</guid>
+      <description>&lt;p&gt;Esu Dominik Somoroko, VILNIUS TECH studentas, grupė PRIf-23/4.&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>
